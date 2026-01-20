@@ -12,7 +12,7 @@ sudo systemctl enable docker
 # Allow ubuntu user to run docker
 usermod -aG docker ubuntu
 
-# Pull or build application image
+# Pull application image
 # Replace IMAGE_NAME if required
-docker pull IMAGE_NAME || docker build -t IMAGE_NAME /path/to/dockerfile
-docker run -d -p 3000:3000 IMAGE_NAME
+docker pull IMAGE_NAME 
+docker run -d -p 3000:80 IMAGE_NAME

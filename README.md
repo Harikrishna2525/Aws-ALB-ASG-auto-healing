@@ -9,6 +9,9 @@ This project demonstrates how to design a **fault-tolerant, auto-healing cloud i
 ---
 
 ## High-Level Architecture
+
+![Auto-Healing Architecture](docs/architecture.png)
+
 - Custom VPC with controlled networking
 - Two public subnets across multiple Availability Zones
 - Application Load Balancer for traffic distribution
